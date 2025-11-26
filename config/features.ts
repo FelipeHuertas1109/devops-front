@@ -20,22 +20,22 @@ export const features = {
       href: '/directivo/horarios',
     },
     reportes: {
-      enabled: false,
+      enabled: true,
       title: '📊 Reportes',
       href: '/directivo/reportes',
     },
     ajustesHoras: {
-      enabled: false,
+      enabled: true,
       title: 'Ajustes de Horas',
       href: '/directivo/ajustes-horas',
     },
     heatmap: {
-      enabled: false,
+      enabled: true,
       title: '🗺️ Mapa de Calor',
       href: '/directivo/heatmap',
     },
     finanzas: {
-      enabled: false,
+      enabled: true,
       title: '💰 Finanzas',
       href: '/directivo/finanzas',
     },
